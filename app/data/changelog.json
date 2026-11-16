@@ -1549,5 +1549,186 @@
     "type": "new-model-detected",
     "source": "openrouter",
     "status": "needs-review"
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "glm-5-3-prime",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 2.8,
+    "new": 1.68
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "glm-5-3-prime",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 8.8,
+    "new": 5.28
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "deepseek-v4-1-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.051,
+    "new": 0.14
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "deepseek-v4-1-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.567,
+    "new": 0.42
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "deepseek-v4-1-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 943718,
+    "new": 393216
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "granite-4-2-8b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.25,
+    "new": 0.15
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "deepseek-v4-pro",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.887226,
+    "new": 0.9
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "deepseek-v4-pro",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 1.774452,
+    "new": 1.5
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "deepseek-v4-pro",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 384000,
+    "new": 393216
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "gemma-3-27b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.45,
+    "new": 0.35
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "llama-3-3-70b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.59,
+    "new": 0.71
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "llama-3-3-70b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.79,
+    "new": 0.71
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "llama-3-3-70b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 32768,
+    "new": 115200
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "llama-3-2-3b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.05,
+    "new": 0.0509
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "llama-3-2-3b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.33,
+    "new": 0.335
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "llama-3-2-3b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 117964,
+    "new": 72000
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "qwen-qwen4-max",
+    "type": "new-model-detected",
+    "source": "openrouter",
+    "status": "needs-review"
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "google-gemini-4-hydrogen",
+    "type": "new-model-detected",
+    "source": "openrouter",
+    "status": "needs-review"
+  },
+  {
+    "date": "2026-11-16",
+    "modelId": "google-gemini-4-carbon",
+    "type": "new-model-detected",
+    "source": "openrouter",
+    "status": "needs-review"
   }
 ]

@@ -770,5 +770,224 @@
       },
       "extractedBenchmarks": []
     }
+  },
+  {
+    "id": "qwen-qwen4-max",
+    "openrouterId": "qwen/qwen4-max",
+    "name": "Qwen: Qwen4 Max",
+    "provider": "qwen",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1000000,
+      "maxOutputTokens": 131072,
+      "pricing": {
+        "input": 1.425,
+        "output": 4.275,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-16",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-16T21:29:47.623898+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": true,
+      "unsupportedSentences": [
+        "The model can process a very large amount of information at once, with a context window of 1,000,000 tokens, which is beneficial for tasks requiring extensive data analysis or understanding long documents.",
+        "It can generate extremely long responses, up to 131,072 tokens, making it suitable for creating detailed reports, extensive articles, or other long-form content."
+      ],
+      "insufficientEvidence": [],
+      "summary": "This model is designed to handle very large amounts of information, capable of processing up to 1,000,000 tokens in a single interaction. It can also generate exceptionally long responses, up to 131,072 tokens. The model has specific pricing for its input and output processing.",
+      "strengths": [
+        "The model can process a very large amount of information at once, with a context window of 1,000,000 tokens, which is beneficial for tasks requiring extensive data analysis or understanding long documents.",
+        "It can generate extremely long responses, up to 131,072 tokens, making it suitable for creating detailed reports, extensive articles, or other long-form content."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context",
+        "writing",
+        "research",
+        "complex reasoning"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 9,
+        "research": 10,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "google-gemini-4-hydrogen",
+    "openrouterId": "google/gemini-4-hydrogen",
+    "name": "Google: Gemini 4 Hydrogen",
+    "provider": "google",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-16",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-16T21:29:47.623898+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "high",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "inPractice.weaknesses",
+        "benchmarkCaveat",
+        "extractedBenchmarks"
+      ],
+      "summary": "This model is designed to handle very large amounts of information, capable of processing over 1 million tokens in its context window, which is the total amount of text it can consider at once. It can also generate extremely long responses, up to nearly 1 million tokens. The model is priced per 1 million tokens, with different rates for input and output.",
+      "strengths": [
+        "The model can process a very large amount of information at once, with a context window of 1,048,576 tokens.",
+        "It can generate exceptionally long responses, with a maximum output of 943,718 tokens."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context",
+        "cheap volume"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 9,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 8
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "google-gemini-4-carbon",
+    "openrouterId": "google/gemini-4-carbon",
+    "name": "Google: Gemini 4 Carbon",
+    "provider": "google",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "pricing": {
+        "input": 2.0,
+        "output": 10.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-16",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-16T21:29:47.623898+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": true,
+      "unsupportedSentences": [
+        "['The pricing structure, particularly for output tokens, might be a consideration for users.']"
+      ],
+      "insufficientEvidence": [
+        "summary",
+        "architecture.explanation",
+        "benchmarkCaveat",
+        "inPractice.strengths",
+        "inPractice.weaknesses",
+        "useCaseTags",
+        "wizardScores.coding",
+        "wizardScores.writing",
+        "wizardScores.research",
+        "wizardScores.agentic"
+      ],
+      "summary": "This model is characterized by its ability to process a very large amount of input information, known as its context window, which is 1,048,576 tokens. It can also generate a substantial amount of output, up to 943,718 tokens. The model's usage is priced per million tokens, with different rates for input and output.",
+      "strengths": [
+        "The model can process a very large amount of input information, referred to as its context window.",
+        "It is capable of generating a substantial number of output tokens."
+      ],
+      "weaknesses": [
+        "The pricing structure, particularly for output tokens, might be a consideration for users."
+      ],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 3,
+        "agentic": 0,
+        "longContext": 9,
+        "cheapVolume": 1
+      },
+      "extractedBenchmarks": []
+    }
   }
 ]

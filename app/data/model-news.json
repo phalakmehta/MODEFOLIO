@@ -78,6 +78,11 @@
   ],
   "deepseek-v4-pro": [
     {
+      "date": "2026-11-14",
+      "headline": "DeepSeek Releases Updated V4 Pro AI Model",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
+    },
+    {
       "date": "2026-09-21",
       "headline": "DeepSeek AI Models Show Increased Security Bugs with Political Prompts",
       "url": "https://venturebeat.com/security/deepseek-injects-50-more-security-bugs-when-prompted-with-chinese-political"
@@ -204,6 +209,13 @@
       "date": "2026-11-08",
       "headline": "GPT-6 Luna and GPT-6.1 Sol Models Now 90% Off",
       "url": "https://anyrouter.dev/blog/releases/2026-11-03-llamport"
+    }
+  ],
+  "qwen3-8-flash": [
+    {
+      "date": "2026-11-14",
+      "headline": "Alibaba Introduces Qwen 3.8 Flash Next AI Model",
+      "url": "https://terra-incognita.blog/posts/ode-to-qwen-3-8-flash-next"
     }
   ]
 }
