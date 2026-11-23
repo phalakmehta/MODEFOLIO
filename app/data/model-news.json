@@ -51,6 +51,11 @@
   ],
   "deepseek-v4-1-flash": [
     {
+      "date": "2026-11-19",
+      "headline": "Prime Intellect issues security alert for DeepSeek v4.1 Flash model",
+      "url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution"
+    },
+    {
       "date": "2026-11-06",
       "headline": "DeepSeek-v4.1-Flash-1017 Can Now Run Locally on 12GB VRAM",
       "url": "https://github.com/Magnvs7/Promethevs"
@@ -69,11 +74,6 @@
       "date": "2026-10-08",
       "headline": "DeepSeek 4.1 Flash Sparks Industry Discussion",
       "url": "https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/"
-    },
-    {
-      "date": "2026-09-21",
-      "headline": "DeepSeek AI Models Show Increased Security Bugs with Political Prompts",
-      "url": "https://venturebeat.com/security/deepseek-injects-50-more-security-bugs-when-prompted-with-chinese-political"
     }
   ],
   "deepseek-v4-pro": [
@@ -110,6 +110,16 @@
     }
   ],
   "qwen3-8-27b": [
+    {
+      "date": "2026-11-23",
+      "headline": "New NariQ version makes Qwen3.8-27B model more accessible",
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
+    },
+    {
+      "date": "2026-11-21",
+      "headline": "Qwen3.8-27B model can 'overthink' in coding, new insights show",
+      "url": "https://penberg.org/blog/qwen38-overthink.html"
+    },
     {
       "date": "2026-10-31",
       "headline": "Team of Qwen3.8-27B Models Outperforms Claude Fable 5 in Coding Challenge",

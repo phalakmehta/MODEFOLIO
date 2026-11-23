@@ -989,5 +989,391 @@
       },
       "extractedBenchmarks": []
     }
+  },
+  {
+    "id": "mistralai-pixtral-large-2502",
+    "openrouterId": "mistralai/pixtral-large-2502",
+    "name": "Mistral: Pixtral Large 2502",
+    "provider": "mistralai",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 128000,
+      "maxOutputTokens": 102400,
+      "pricing": {
+        "input": 2.0,
+        "output": 6.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-23",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-23T23:10:53.976229+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "high",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "benchmarkCaveat",
+        "extractedBenchmarks"
+      ],
+      "summary": "This model is designed to handle extensive amounts of information, featuring a large context window, which is the total amount of text an AI model can consider at one time. It can also generate very long responses, with a high maximum output in tokens, which are pieces of words or characters that an AI model processes. The pricing for using the model is specified per million tokens for both input and output.",
+      "strengths": [
+        "The model can process a large amount of information at once, with a context window of 128,000 tokens.",
+        "It is capable of generating very long responses, up to 102,400 tokens in a single output."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 9,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "google-gemini-4-neon",
+    "openrouterId": "google/gemini-4-neon",
+    "name": "Google: Gemini 4 Neon",
+    "provider": "google",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "pricing": {
+        "input": 3.0,
+        "output": 15.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-23",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-23T23:10:53.976229+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture"
+      ],
+      "summary": "This model is designed to handle and generate extremely long texts, featuring a very large context window for processing extensive inputs and a substantial maximum output limit for generating lengthy responses. Its usage is priced based on the number of tokens processed and generated.",
+      "strengths": [
+        "Processing and understanding very long documents or conversations due to its large context window.",
+        "Generating extensive and detailed outputs, enabled by its high maximum output token limit."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context",
+        "writing",
+        "research"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 8,
+        "research": 8,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 3
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "openai-gpt-6.2-astra-pro",
+    "openrouterId": "openai/gpt-6.2-astra-pro",
+    "name": "OpenAI: GPT-6.2 Astra Pro",
+    "provider": "openai",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 8.0,
+        "output": 40.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-23",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-23T23:10:53.976229+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "high",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "benchmarkCaveat",
+        "inPractice.weaknesses",
+        "extractedBenchmarks",
+        "architecture.explanation"
+      ],
+      "summary": "This model is characterized by an exceptionally large context window, allowing it to process over a million tokens of input, and a high maximum output capacity, enabling it to generate very long responses up to 128,000 tokens.",
+      "strengths": [
+        "The model's context window of 1,050,000 tokens is very large, enabling it to process extensive amounts of information at once.",
+        "Its maximum output of 128,000 tokens allows for the generation of substantial responses."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context",
+        "writing",
+        "research",
+        "coding",
+        "complex reasoning"
+      ],
+      "wizardScores": {
+        "coding": 8,
+        "writing": 9,
+        "research": 9,
+        "agentic": 7,
+        "longContext": 10,
+        "cheapVolume": 3
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "openai-gpt-6.2-astra",
+    "openrouterId": "openai/gpt-6.2-astra",
+    "name": "OpenAI: GPT-6.2 Astra",
+    "provider": "openai",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 8.0,
+        "output": 40.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-23",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-23T23:10:53.976229+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "high",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture"
+      ],
+      "summary": "This model is designed to handle and generate very long texts, featuring an exceptionally large context window and the ability to produce extensive outputs.",
+      "strengths": [
+        "Capable of processing and understanding a very large amount of information at once due to its extensive context window.",
+        "Can generate exceptionally long responses or documents."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context",
+        "research"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 7,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 3
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "openai-gpt-6.2-sol-pro",
+    "openrouterId": "openai/gpt-6.2-sol-pro",
+    "name": "OpenAI: GPT-6.2 Sol Pro",
+    "provider": "openai",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 2.0,
+        "output": 10.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-23",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-11-23T23:10:53.976229+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "medium",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "inPractice.weaknesses",
+        "architecture.explanation",
+        "benchmarkCaveat",
+        "coding",
+        "writing",
+        "research",
+        "agentic",
+        "cheapVolume"
+      ],
+      "summary": "This model is designed to handle extremely long inputs and generate very extensive outputs. It can process up to 1,050,000 tokens in its context window and produce responses as long as 128,000 tokens. The pricing structure indicates a higher cost for generating output compared to processing input.",
+      "strengths": [
+        "The model can process an exceptionally large amount of input information, up to 1,050,000 tokens, which is useful for tasks requiring extensive context.",
+        "It can generate very long responses, with a maximum output length of 128,000 tokens."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "openai-gpt-6.2-sol",
+    "openrouterId": "openai/gpt-6.2-sol",
+    "name": "OpenAI: GPT-6.2 Sol",
+    "provider": "openai",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 2.0,
+        "output": 10.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-11-23",
+    "updateSource": "automated-pending-review"
   }
 ]

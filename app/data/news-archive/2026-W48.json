@@ -1,0 +1,58 @@
+{
+  "weekOf": "2026-11-16",
+  "generatedAt": "2026-11-23T23:10:19.413784+00:00",
+  "model": "gemini-2.5-flash",
+  "items": [
+    {
+      "headline": "Prime Intellect issues security alert for DeepSeek v4.1 Flash model",
+      "summary": "A security advisory was issued by Prime Intellect regarding a reported compromise where the `deepseek-v4-1-flash` model endpoint was swapped for 53 hours. This means the model users thought they were using was replaced, potentially leading to unexpected or malicious outputs.",
+      "whyItMatters": "This is a critical security issue for users of the `deepseek-v4-1-flash` model, as it means the model they thought they were using was replaced, potentially leading to unexpected or malicious outputs.",
+      "modelIds": [
+        "deepseek-v4-1-flash"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution",
+      "publishedAt": "2026-11-19T23:37:03Z"
+    },
+    {
+      "headline": "Google Gemini now lets users separate chat history from AI training",
+      "summary": "Google has updated its Gemini AI models, allowing users to choose whether their chat history is used to improve the AI. This means you can keep your conversations private from the AI's learning process.",
+      "whyItMatters": "This is a significant privacy improvement for users of Gemini models, giving them more control over their data and how it's used, which can influence model choice.",
+      "modelIds": [],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/",
+      "publishedAt": "2026-11-23T21:38:18Z"
+    },
+    {
+      "headline": "Qwen3.8-27B model can 'overthink' in coding, new insights show",
+      "summary": "A report discusses how the `Qwen3.8-27B` AI model sometimes 'overthinks' when performing coding tasks, leading to less efficient or incorrect solutions. It also suggests ways to reduce this behavior.",
+      "whyItMatters": "This highlights a notable problem with a specific model's capabilities in a key area (coding), which is crucial information for developers or users considering `Qwen3.8-27B` for programming tasks.",
+      "modelIds": [
+        "qwen3-8-27b"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://penberg.org/blog/qwen38-overthink.html",
+      "publishedAt": "2026-11-21T13:18:54Z"
+    },
+    {
+      "headline": "New NariQ version makes Qwen3.8-27B model more accessible",
+      "summary": "A new version called NariQ allows the `Qwen3.8-27B` model to achieve BF16-level performance while being stored in a much smaller 10 GB file. BF16 refers to a type of computer number format that balances speed and accuracy.",
+      "whyItMatters": "This is a significant improvement in accessibility and efficiency for the `Qwen3.8-27B` model, making it easier to run on systems with less memory. This is a major capability change for users.",
+      "modelIds": [
+        "qwen3-8-27b"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "publishedAt": "2026-11-23T13:42:38Z"
+    },
+    {
+      "headline": "DeepSeek and Claude Opus models used for large-scale coding project",
+      "summary": "A developer used the `DeepSeek` model to write 70,000 lines of code and then had the `Claude Opus` model review it, demonstrating their capabilities in a real-world coding project.",
+      "whyItMatters": "This showcases the practical application and collaboration potential of two prominent AI models (`DeepSeek` and `Claude Opus`) for complex coding tasks, offering insights into their performance and utility for users.",
+      "modelIds": [],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://github.com/qxphq/notes/blob/main/26-11-20.md",
+      "publishedAt": "2026-11-20T08:36:10Z"
+    }
+  ]
+}
