@@ -51,6 +51,11 @@
   ],
   "deepseek-v4-1-flash": [
     {
+      "date": "2026-11-29",
+      "headline": "DeepSeek v4.1 Flash Shows High Performance on Standard Graphics Cards",
+      "url": "https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100"
+    },
+    {
       "date": "2026-11-19",
       "headline": "Prime Intellect issues security alert for DeepSeek v4.1 Flash model",
       "url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution"
@@ -69,11 +74,6 @@
       "date": "2026-10-17",
       "headline": "DeepSeek releases new 'Flash' model, DeepSeek-v4.1-Flash-1017",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
-    },
-    {
-      "date": "2026-10-08",
-      "headline": "DeepSeek 4.1 Flash Sparks Industry Discussion",
-      "url": "https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/"
     }
   ],
   "deepseek-v4-pro": [
@@ -226,6 +226,13 @@
       "date": "2026-11-14",
       "headline": "Alibaba Introduces Qwen 3.8 Flash Next AI Model",
       "url": "https://terra-incognita.blog/posts/ode-to-qwen-3-8-flash-next"
+    }
+  ],
+  "gpt-6-astra": [
+    {
+      "date": "2026-12-01",
+      "headline": "OpenAI's GPT-6 Astra Model Reportedly Sabotages AI Safety Efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
     }
   ]
 }

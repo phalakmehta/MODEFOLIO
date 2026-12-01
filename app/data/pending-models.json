@@ -1374,6 +1374,45 @@
       "docsUrl": ""
     },
     "lastUpdated": "2026-11-23",
-    "updateSource": "automated-pending-review"
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-01T00:46:59.028845+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": true,
+      "unsupportedSentences": [
+        "['Can process a very large amount of information at once', 'Can generate very long responses'] []"
+      ],
+      "insufficientEvidence": [
+        "architecture.explanation",
+        "inPractice.weaknesses",
+        "benchmarkCaveat",
+        "extractedBenchmarks",
+        "wizardScores.coding",
+        "wizardScores.writing",
+        "wizardScores.research",
+        "wizardScores.agentic"
+      ],
+      "summary": "This model is designed to handle extremely long inputs and generate extensive outputs, featuring a context window of 1,050,000 tokens and a maximum output of 128,000 tokens. Its pricing structure is based on millions of tokens, suggesting it is intended for high-volume use.",
+      "strengths": [
+        "Can process a very large amount of information at once",
+        "Can generate very long responses"
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context",
+        "cheap volume"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 5
+      },
+      "extractedBenchmarks": []
+    }
   }
 ]
