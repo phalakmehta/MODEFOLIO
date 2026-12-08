@@ -155,22 +155,6 @@
       "gemini-3.5-flash-lite"
     ]
   },
-  "gemini-2-5-pro": {
-    "openrouterId": "google/gemini-2.5-pro",
-    "aliases": [
-      "2.5 Pro",
-      "Gemini 2.5 Pro",
-      "gemini-2.5-pro"
-    ]
-  },
-  "gemini-2-5-flash": {
-    "openrouterId": "google/gemini-2.5-flash",
-    "aliases": [
-      "2.5 Flash",
-      "Gemini 2.5 Flash",
-      "gemini-2.5-flash"
-    ]
-  },
   "gemini-2-5-flash-lite": {
     "openrouterId": "google/gemini-2.5-flash-lite",
     "aliases": [
@@ -350,13 +334,6 @@
       "Mistral Small 4",
       "Small 4",
       "mistral-small-2603"
-    ]
-  },
-  "devstral-2": {
-    "openrouterId": "mistralai/devstral-2512",
-    "aliases": [
-      "Devstral 2",
-      "devstral-2512"
     ]
   },
   "command-a-plus": {

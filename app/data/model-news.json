@@ -51,6 +51,16 @@
   ],
   "deepseek-v4-1-flash": [
     {
+      "date": "2026-12-03",
+      "headline": "Unmodified DeepSeek-v4.1-Flash Runs Locally on a Single Consumer RTX 4090 GPU",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "DeepSeek Considers Limiting Open-Source Releases Due to Safety and Security Concerns",
+      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+    },
+    {
       "date": "2026-11-29",
       "headline": "DeepSeek v4.1 Flash Shows High Performance on Standard Graphics Cards",
       "url": "https://github.com/Tensward/tensward/tree/main/examples/deepseek-v4.1-flash-h100"
@@ -64,19 +74,14 @@
       "date": "2026-11-06",
       "headline": "DeepSeek-v4.1-Flash-1017 Can Now Run Locally on 12GB VRAM",
       "url": "https://github.com/Magnvs7/Promethevs"
-    },
-    {
-      "date": "2026-10-21",
-      "headline": "Alibaba hikes DeepSeek V4 Flash output prices by 230%",
-      "url": "https://www.stork.ai/newsletter/2026-10-20-alibaba-quietly-tripled-deepseek-prices#lead"
-    },
-    {
-      "date": "2026-10-17",
-      "headline": "DeepSeek releases new 'Flash' model, DeepSeek-v4.1-Flash-1017",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
     }
   ],
   "deepseek-v4-pro": [
+    {
+      "date": "2026-12-03",
+      "headline": "DeepSeek Considers Limiting Open-Source Releases Due to Safety and Security Concerns",
+      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+    },
     {
       "date": "2026-11-14",
       "headline": "DeepSeek Releases Updated V4 Pro AI Model",
@@ -89,6 +94,11 @@
     }
   ],
   "deepseek-v3-2": [
+    {
+      "date": "2026-12-03",
+      "headline": "DeepSeek Considers Limiting Open-Source Releases Due to Safety and Security Concerns",
+      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+    },
     {
       "date": "2026-09-21",
       "headline": "DeepSeek AI Models Show Increased Security Bugs with Political Prompts",

@@ -1,0 +1,58 @@
+{
+  "weekOf": "2026-12-01",
+  "generatedAt": "2026-12-08T01:02:10.101045+00:00",
+  "model": "gemini-2.5-flash",
+  "items": [
+    {
+      "headline": "DeepSeek Considers Limiting Open-Source Releases Due to Safety and Security Concerns",
+      "summary": "DeepSeek announced it may keep its most powerful artificial intelligence models closed-source instead of releasing them freely, citing rising global safety fears, cyberattacks, and security risks.",
+      "whyItMatters": "This marks a major shift for developers and users who rely on open-source AI models (models whose underlying code is publicly available to modify and run locally) for custom applications and privacy.",
+      "modelIds": [
+        "deepseek-v4-1-flash",
+        "deepseek-v4-pro",
+        "deepseek-v3-2"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+      "publishedAt": "2026-12-03T19:43:11Z"
+    },
+    {
+      "headline": "Google Announces Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Google introduced Gemini 4 Live along with a live translation feature, expanding real-time interactive capabilities for its conversational model line.",
+      "whyItMatters": "Users looking for real-time voice and translation features get an upgraded option, though availability may depend on specific platform quotas and developer API updates.",
+      "modelIds": [],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publishedAt": "2026-12-02T17:13:01Z"
+    },
+    {
+      "headline": "Mistral Releases Crash Prediction Model and Vibe Coding Agent",
+      "summary": "Mistral introduced a new specialized model focusing on automotive crash prediction, alongside Mistral Vibe, a coding agent built specifically to handle large codebases (collections of computer programming source code).",
+      "whyItMatters": "This highlights the expanding trend of domain-specific AI models tailored for safety simulation and heavy software engineering tasks rather than general chat.",
+      "modelIds": [],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publishedAt": "2026-12-03T14:02:25Z"
+    },
+    {
+      "headline": "Mid-Conversation System Instructions Added to the Gemini API",
+      "summary": "Google updated its developer tools to support mid-conversation system instructions in the Gemini API, letting developers change how the model behaves while a chat is already happening.",
+      "whyItMatters": "This gives developers much finer control over application behavior without needing to restart a chat session from scratch when user requirements shift.",
+      "modelIds": [],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAt": "2026-12-06T17:08:35Z"
+    },
+    {
+      "headline": "Unmodified DeepSeek-v4.1-Flash Runs Locally on a Single Consumer RTX 4090 GPU",
+      "summary": "Researchers demonstrated that an unmodified 748-billion-parameter DeepSeek-v4.1-Flash model can be run locally on a single consumer graphics card (RTX 4090), achieving usable speeds with specialized optimization techniques.",
+      "whyItMatters": "It demonstrates how hardware efficiency techniques are lowering the barrier for enthusiasts to run massive models locally without enterprise server clusters.",
+      "modelIds": [
+        "deepseek-v4-1-flash"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "publishedAt": "2026-12-03T20:30:54Z"
+    }
+  ]
+}

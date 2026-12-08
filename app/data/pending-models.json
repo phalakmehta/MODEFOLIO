@@ -1414,5 +1414,142 @@
       },
       "extractedBenchmarks": []
     }
+  },
+  {
+    "id": "qwen-qwen4-35b-a3b",
+    "openrouterId": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "provider": "qwen",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "pricing": {
+        "input": 0.06,
+        "output": 0.36,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-08",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-08T01:02:31.235107+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "strengths",
+        "weaknesses",
+        "benchmarkCaveat",
+        "wizardScores"
+      ],
+      "summary": "This model supports a very large context window (the amount of text it can read and remember at once) of 1048576 tokens.",
+      "strengths": [
+        "Can handle very large amounts of text at once due to its 1048576 token context window."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "anthropic-claude-mythos-5.2",
+    "openrouterId": "anthropic/claude-mythos-5.2",
+    "name": "Anthropic: Claude Mythos 5.2",
+    "provider": "anthropic",
+    "releaseDate": "2026-11",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 8.0,
+        "output": 40.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-08",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-08T01:02:31.235107+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "strengths",
+        "weaknesses",
+        "wizardScores"
+      ],
+      "summary": "The model supports a very large context window of 1,000,000 tokens (the amount of text the model can process at once) and a maximum output of 128,000 tokens.",
+      "strengths": [
+        "Can handle up to 1,000,000 tokens of context window, allowing it to process large amounts of information at once."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
   }
 ]
