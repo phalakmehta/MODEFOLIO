@@ -164,17 +164,6 @@
     },
     "curated": true
   },
-  "o3": {
-    "scores": {
-      "coding": 8,
-      "writing": 6,
-      "research": 8,
-      "agentic": 6,
-      "longContext": 6,
-      "cheapVolume": 5
-    },
-    "curated": true
-  },
   "gpt-4o": {
     "scores": {
       "coding": 6,
@@ -568,17 +557,6 @@
       "agentic": 4,
       "longContext": 8,
       "cheapVolume": 8
-    },
-    "curated": true
-  },
-  "nova-premier": {
-    "scores": {
-      "coding": 6,
-      "writing": 6,
-      "research": 7,
-      "agentic": 5,
-      "longContext": 8,
-      "cheapVolume": 3
     },
     "curated": true
   },

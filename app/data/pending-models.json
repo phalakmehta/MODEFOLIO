@@ -1551,5 +1551,206 @@
       },
       "extractedBenchmarks": []
     }
+  },
+  {
+    "id": "deepseek-deepseek-v4.1-flash-1214",
+    "openrouterId": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "provider": "deepseek",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "pricing": {
+        "input": 0.018,
+        "output": 0.2,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-15",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-15T09:16:21.750124+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": true,
+      "unsupportedSentences": [
+        "insufficient evidence insufficient evidence [] []"
+      ],
+      "insufficientEvidence": [
+        "summary",
+        "strengths",
+        "weaknesses",
+        "architecture",
+        "benchmarkCaveat",
+        "wizardScores"
+      ],
+      "summary": "insufficient evidence",
+      "strengths": [],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 0,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "openai-gpt-6.3-astra",
+    "openrouterId": "openai/gpt-6.3-astra",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "provider": "openai",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 8.0,
+        "output": 40.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-15",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-15T09:16:21.750124+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "strengths",
+        "weaknesses",
+        "benchmarkCaveat"
+      ],
+      "summary": "The model supports a very large context window of 1050000 tokens (the amount of text it can read and process at once), along with a maximum output token limit of 128000.",
+      "strengths": [
+        "Can process very large amounts of text at once due to its large context window."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "google-gemini-nano-banana-3",
+    "openrouterId": "google/gemini-nano-banana-3",
+    "name": "Google: Nano Banana 3",
+    "provider": "google",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 131072,
+      "maxOutputTokens": 65536,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-15",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-15T09:16:21.750124+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "inPractice",
+        "architecture",
+        "wizardScores"
+      ],
+      "summary": "The model has a large context window allowing it to process extensive text, and specific output limits and pricing metrics.",
+      "strengths": [],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 0,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
   }
 ]

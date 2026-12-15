@@ -2417,5 +2417,230 @@
     "type": "new-model-detected",
     "source": "openrouter",
     "status": "needs-review"
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "deepseek-v4-1-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.0503,
+    "new": 0.05
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "glm-5-3-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.0399,
+    "new": 0.042
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "glm-5-3-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.0784,
+    "new": 0.184
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "glm-5-3-flash",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 131072,
+    "new": 943718
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "qwen3-8-27b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.06,
+    "new": 0.035
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "qwen3-8-27b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 1.96,
+    "new": 1.5
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "qwen3-8-27b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 235929,
+    "new": 131072
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "nemotron-3-5-lightning",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.06,
+    "new": 0.03
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "nemotron-3-5-lightning",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.16,
+    "new": 0.15
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "nemotron-3-5-lightning",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "context-change",
+    "field": "specs.contextWindow",
+    "old": 262144,
+    "new": 1048576
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "nemotron-3-5-lightning",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 32768,
+    "new": 943718
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "meta-muse-glimmer-30b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.3,
+    "new": 0.13
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "meta-muse-glimmer-30b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 1.2,
+    "new": 0.9
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "meta-muse-glimmer-30b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 16384,
+    "new": 117964
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "deepseek-v4-pro",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.89,
+    "new": 0.888188
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "deepseek-v4-pro",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 1.5069,
+    "new": 1.5075
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "gemma-4-26b-a4b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.input",
+    "old": 0.04455,
+    "new": 0.09
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "gemma-4-26b-a4b",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "price-change",
+    "field": "specs.pricing.output",
+    "old": 0.16335,
+    "new": 0.27
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "gpt-5-mini",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "max-output-change",
+    "field": "specs.maxOutputTokens",
+    "old": 128000,
+    "new": 360000
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "nova-premier",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "model-retired"
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "o3",
+    "source": "openrouter",
+    "status": "applied",
+    "type": "model-retired"
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "deepseek-deepseek-v4.1-flash-1214",
+    "type": "new-model-detected",
+    "source": "openrouter",
+    "status": "needs-review"
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "openai-gpt-6.3-astra",
+    "type": "new-model-detected",
+    "source": "openrouter",
+    "status": "needs-review"
+  },
+  {
+    "date": "2026-12-15",
+    "modelId": "google-gemini-nano-banana-3",
+    "type": "new-model-detected",
+    "source": "openrouter",
+    "status": "needs-review"
   }
 ]

@@ -112,10 +112,6 @@
       "gpt-oss-120b"
     ]
   },
-  "o3": {
-    "openrouterId": "openai/o3",
-    "aliases": []
-  },
   "gpt-4o": {
     "openrouterId": "openai/gpt-4o",
     "aliases": [
@@ -394,14 +390,6 @@
       "2 Lite",
       "Nova 2 Lite",
       "nova-2-lite-v1"
-    ]
-  },
-  "nova-premier": {
-    "openrouterId": "amazon/nova-premier-v1",
-    "aliases": [
-      "Nova Premier",
-      "Premier",
-      "nova-premier-v1"
     ]
   },
   "nemotron-3-5-lightning": {
