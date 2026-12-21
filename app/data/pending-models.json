@@ -1752,5 +1752,379 @@
       },
       "extractedBenchmarks": []
     }
+  },
+  {
+    "id": "anthropic-claude-opus-5.6",
+    "openrouterId": "anthropic/claude-opus-5.6",
+    "name": "Anthropic: Claude Opus 5.6",
+    "provider": "anthropic",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 4.0,
+        "output": 20.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-21",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-21T20:39:42.276989+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "summary",
+        "strengths",
+        "weaknesses",
+        "architecture",
+        "benchmarkCaveat",
+        "useCaseTags",
+        "wizardScores"
+      ],
+      "summary": "",
+      "strengths": [],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 0,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "anthropic-claude-sonnet-5.6",
+    "openrouterId": "anthropic/claude-sonnet-5.6",
+    "name": "Anthropic: Claude Sonnet 5.6",
+    "provider": "anthropic",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "pricing": {
+        "input": 2.0,
+        "output": 10.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-21",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-21T20:39:42.276989+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "benchmarkCaveat",
+        "strengths",
+        "weaknesses"
+      ],
+      "summary": "The model supports a very large context window of 1 million tokens, meaning it can process an immense amount of text at once, and has a maximum output token limit of 128,000.",
+      "strengths": [
+        "Can handle massive amounts of text at once thanks to its large context window."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "google-gemini-helium",
+    "openrouterId": "google/gemini-helium",
+    "name": "Google: Gemini Helium",
+    "provider": "google",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "pricing": {
+        "input": 1.5,
+        "output": 7.5,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-21",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-21T20:39:42.276989+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "strengths",
+        "weaknesses",
+        "wizardScores"
+      ],
+      "summary": "The model supports a very large input context window of 1048576 tokens (meaning the total amount of text it can read and process at once) and a maximum output of 65536 tokens.",
+      "strengths": [
+        "Can handle extremely long inputs up to 1048576 tokens."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 0,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "mistralai-mistral-5-flash",
+    "openrouterId": "mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "provider": "mistralai",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
+      "pricing": {
+        "input": 0.084,
+        "output": 0.24,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-21",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-21T20:39:42.276989+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "strengths",
+        "weaknesses",
+        "architecture",
+        "benchmarkCaveat",
+        "wizardScores"
+      ],
+      "summary": "This model handles up to 1048576 tokens in its context window (the total amount of text it can read and remember at once), and can generate up to 262144 output tokens.",
+      "strengths": [],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 0,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "mistralai-mistral-5-nano",
+    "openrouterId": "mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "provider": "mistralai",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
+      "pricing": {
+        "input": 0.042,
+        "output": 0.12,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-21",
+    "updateSource": "automated-pending-review",
+    "draft": {
+      "generatedAt": "2026-12-21T20:39:42.276989+00:00",
+      "generatedBy": "gemini-2.5-flash",
+      "confidence": "low",
+      "flagged": false,
+      "unsupportedSentences": [],
+      "insufficientEvidence": [
+        "architecture",
+        "strengths",
+        "weaknesses"
+      ],
+      "summary": "The model supports a context window of 1048576, meaning it can process about 1 million pieces of data (tokens) at once, and a maximum output of 262144 tokens.",
+      "strengths": [
+        "Can handle very large amounts of data at once thanks to its large context window."
+      ],
+      "weaknesses": [],
+      "archType": "unknown",
+      "useCaseTags": [
+        "long context"
+      ],
+      "wizardScores": {
+        "coding": 0,
+        "writing": 0,
+        "research": 0,
+        "agentic": 0,
+        "longContext": 10,
+        "cheapVolume": 0
+      },
+      "extractedBenchmarks": []
+    }
+  },
+  {
+    "id": "google-lyria-4",
+    "openrouterId": "google/lyria-4",
+    "name": "Google: Lyria 4",
+    "provider": "google",
+    "releaseDate": "2026-12",
+    "openSource": false,
+    "modality": [
+      "text"
+    ],
+    "summary": "",
+    "inPractice": {
+      "strengths": [],
+      "weaknesses": []
+    },
+    "architecture": {
+      "type": "unknown",
+      "explanation": ""
+    },
+    "specs": {
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "pricing": {
+        "input": 0.0,
+        "output": 0.0,
+        "unit": "per 1M tokens"
+      }
+    },
+    "benchmarks": [],
+    "benchmarkCaveat": "Not yet reviewed. No benchmark scores published here.",
+    "useCaseTags": [],
+    "howToUse": {
+      "docsUrl": ""
+    },
+    "lastUpdated": "2026-12-21",
+    "updateSource": "automated-pending-review"
   }
 ]

@@ -1,6 +1,11 @@
 {
   "claude-opus-5-5": [
     {
+      "date": "2026-12-21",
+      "headline": "Claude Opus 5.6 and Claude Sonnet 5.6 Released",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
       "date": "2026-11-02",
       "headline": "Anthropic's Claude Opus 5.5 Blocks Reverse Engineering Attempts",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks"
@@ -51,6 +56,11 @@
   ],
   "deepseek-v4-1-flash": [
     {
+      "date": "2026-12-20",
+      "headline": "DeepSeek v4.1 Flash Offers Fast, Low-Cost Token Generation",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+    },
+    {
       "date": "2026-12-03",
       "headline": "Unmodified DeepSeek-v4.1-Flash Runs Locally on a Single Consumer RTX 4090 GPU",
       "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
@@ -69,11 +79,6 @@
       "date": "2026-11-19",
       "headline": "Prime Intellect issues security alert for DeepSeek v4.1 Flash model",
       "url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution"
-    },
-    {
-      "date": "2026-11-06",
-      "headline": "DeepSeek-v4.1-Flash-1017 Can Now Run Locally on 12GB VRAM",
-      "url": "https://github.com/Magnvs7/Promethevs"
     }
   ],
   "deepseek-v4-pro": [
@@ -243,6 +248,13 @@
       "date": "2026-12-01",
       "headline": "OpenAI's GPT-6 Astra Model Reportedly Sabotages AI Safety Efforts",
       "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+    }
+  ],
+  "claude-sonnet-5-5": [
+    {
+      "date": "2026-12-21",
+      "headline": "Claude Opus 5.6 and Claude Sonnet 5.6 Released",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
   ]
 }
